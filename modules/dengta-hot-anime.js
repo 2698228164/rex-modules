@@ -10,11 +10,11 @@
 var WidgetMetadata = {
   id: "rex.dengta.hot-anime",
   title: "灯塔热播动漫",
-  version: "1.3.2",
+  version: "1.3.3",
   requiredVersion: "0.0.1",
   description: "灯塔专业版热播动漫正片播放量排行：新番榜、年番榜、古风榜、都市榜、科幻榜，日榜 / 周榜 / 月榜，支持翻页，匹配到 TMDB 的作品可直接匹配资源库",
   author: "Justin",
-  site: "https://datart.taopiaopiao.com/shareSite/35de2f3e29e64ce586de61eb751d33ab",
+  site: "https://github.com/2698228164/rex-modules",
   // 图标取自 App Store 上「灯塔专业版」的应用图标（512×512）
   iconurl: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/55/37/af553732-4882-4f24-8075-9759f4c7d2f5/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg",
   i18n: {

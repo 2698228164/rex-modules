@@ -6,7 +6,7 @@
 
 | 模块 | 版本 | 文件 | 说明 |
 |---|---|---|---|
-| 灯塔热播动漫 | 1.3.2 | [modules/dengta-hot-anime.js](modules/dengta-hot-anime.js) | 灯塔专业版热播动漫正片播放量排行（日榜 / 周榜 / 月榜），匹配到 TMDB 的作品可直接匹配资源库 |
+| 灯塔热播动漫 | 1.3.3 | [modules/dengta-hot-anime.js](modules/dengta-hot-anime.js) | 灯塔专业版热播动漫正片播放量排行（日榜 / 周榜 / 月榜），匹配到 TMDB 的作品可直接匹配资源库 |
 
 ## 导入
 
