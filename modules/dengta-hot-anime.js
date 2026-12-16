@@ -10,7 +10,7 @@
 var WidgetMetadata = {
   id: "rex.dengta.hot-anime",
   title: "灯塔热播动漫",
-  version: "1.3.3",
+  version: "1.3.4",
   requiredVersion: "0.0.1",
   description: "灯塔专业版热播动漫正片播放量排行：新番榜、年番榜、古风榜、都市榜、科幻榜，日榜 / 周榜 / 月榜，支持翻页，匹配到 TMDB 的作品可直接匹配资源库",
   author: "Justin",
@@ -73,7 +73,7 @@ var WidgetMetadata = {
     title: "热播动漫",
     functionName: "loadList",
     type: "video",
-    cacheDuration: 21600,
+    cacheDuration: 0, // 不缓存榜单结果，每次打开都重新取数；TMDB 匹配仍走模块自己的缓存
     params: [
       { name: "board", title: "榜单", type: "enumeration", enumOptions: [
         { title: "全部榜单", value: "all" },
