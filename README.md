@@ -7,6 +7,7 @@ Rex（rexnow.tv）单文件模块集合。每个模块为独立的 JavaScript �
 | 模块 | 版本 | 文件 |
 | --- | --- | --- |
 | 灯塔热播动漫 | 1.3.4 | `modules/dengta-hot-anime.js` |
+| 通用榜单（二次开发） | 0.2.4 | `modules/charts-universal.js` |
 
 ## 灯塔热播动漫
 
@@ -64,6 +65,22 @@ https://raw.githubusercontent.com/2698228164/rex-modules/main/modules/dengta-hot
 node --test tests/dengta-hot-anime.test.js
 ```
 
+## 通用榜单（二次开发）
+
+基于 [baranwang/rex-widget](https://github.com/baranwang/rex-widget/tree/main/apps/charts-universal) 的 `charts-universal` 二次开发（原作者 Baran，MIT 许可），署名 Baran / 清水。汇总腾讯视频、爱奇艺、优酷视频、芒果 TV、哔哩哔哩各频道热门榜单，封面经 MediaRef / TMDB 匹配。
+
+地址导入：
+
+```
+https://raw.githubusercontent.com/2698228164/rex-modules/main/modules/charts-universal.js
+```
+
+二次开发改动：
+
+- 修复榜单分类失效：原实现通过 `dynamicOptions` 按频道动态加载榜单选项，部分 Rex 版本不刷新动态选项，切换频道后分类失效。改为静态 `belongTo` 参数，每频道一个 `chart_<频道>`，选项写死在元数据中。
+- 新增动漫总榜：聚合哔哩哔哩国创三日榜（25%）、腾讯视频动漫热搜榜（25%）、爱奇艺动漫热播榜（20%）、优酷国创榜（20%）、芒果 TV 动漫热播榜（10%），按归一化片名合并，综合分 = Σ 权重 × 排名分，未上榜记 0。非官方统一排名，单源失败自动降级；未匹配到 TMDB 的作品以平台卡片保留展示，避免排名缺位。
+- 本仓库构建未注入 MediaRef 内置 key，TMDB 匹配走标题搜索；可在全局配置填写自己的 MediaRef API Key，启用按平台作品 ID 精确反查。
+
 ## 声明
 
-数据来自灯塔专业版公开分享页面，仅供个人学习参考，版权归灯塔专业版所有。TMDB 数据来自 The Movie Database 公开接口。
+数据来自灯塔专业版公开分享页面，仅供个人学习参考，版权归灯塔专业版所有。TMDB 数据来自 The Movie Database 公开接口。通用榜单模块基于 baranwang/rex-widget 的 charts-universal 二次开发，遵循 MIT 许可，版权归原作者 Baran 所有。
